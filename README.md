@@ -2,6 +2,10 @@
 
 Platform manajemen database PostgreSQL: kontrol akses lewat group, database explorer, dan migration schema berversi. Backend Go menyajikan JSON API; antarmukanya berupa Single-Page Application (React + Vite).
 
+## Architecture
+
+![datanest Architecture](assets/architecture.svg)
+
 ## Isi
 
 - [Kebutuhan](#kebutuhan)
