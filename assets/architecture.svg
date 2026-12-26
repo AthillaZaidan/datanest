@@ -2,7 +2,7 @@
   <defs>
     <linearGradient id="titleGrad" x1="0" y1="0" x2="1" y2="0">
       <stop offset="0%" stop-color="#2563eb"/>
-      <stop offset="100%" stop-color="#3b82f6"/>
+      <stop offset="100%" stop-color="#2563eb"/>
     </linearGradient>
     <filter id="titleShadow" x="-6%" y="-12%" width="112%" height="140%">
       <feDropShadow dx="0" dy="3" stdDeviation="5" flood-color="#2563eb" flood-opacity="0.22"/>
@@ -20,13 +20,13 @@
       <path d="M 0 1.2 L 9 5 L 0 8.8 z" fill="#2563eb"/>
     </marker>
     <marker id="arrAmber" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
-      <path d="M 0 1.2 L 9 5 L 0 8.8 z" fill="#d97706"/>
+      <path d="M 0 1.2 L 9 5 L 0 8.8 z" fill="#334155"/>
     </marker>
     <marker id="arrEmerald" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
-      <path d="M 0 1.2 L 9 5 L 0 8.8 z" fill="#059669"/>
+      <path d="M 0 1.2 L 9 5 L 0 8.8 z" fill="#2563eb"/>
     </marker>
     <marker id="arrViolet" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
-      <path d="M 0 1.2 L 9 5 L 0 8.8 z" fill="#7c3aed"/>
+      <path d="M 0 1.2 L 9 5 L 0 8.8 z" fill="#2563eb"/>
     </marker>
   </defs>
 
@@ -44,7 +44,7 @@
 
   <!-- Legend -->
   <g>
-    <rect x="934" y="20" width="322" height="32" rx="8" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1"/><line x1="946" y1="36" x2="966" y2="36" stroke="#334155" stroke-width="1.8" marker-end="url(#arrSlate)"/><text x="972" y="40" fill="#0f172a" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="10.2" font-weight="600">Sync / SQL</text><line x1="1043" y1="36" x2="1063" y2="36" stroke="#334155" stroke-width="1.8" stroke-dasharray="4 3" marker-end="url(#arrSlate)"/><text x="1069" y="40" fill="#0f172a" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="10.2" font-weight="600">Async / OTel</text><rect x="1151" y="29" width="14" height="14" rx="3" fill="#fff1f2" stroke="#ef4444" stroke-width="1.3" stroke-dasharray="3 2"/><text x="1171" y="40" fill="#0f172a" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="10.2" font-weight="600">Guarded / Denied</text>
+    <rect x="934" y="20" width="322" height="32" rx="8" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1"/><line x1="946" y1="36" x2="966" y2="36" stroke="#334155" stroke-width="1.8" marker-end="url(#arrSlate)"/><text x="972" y="40" fill="#0f172a" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="10.2" font-weight="600">Sync / SQL</text><line x1="1043" y1="36" x2="1063" y2="36" stroke="#334155" stroke-width="1.8" stroke-dasharray="4 3" marker-end="url(#arrSlate)"/><text x="1069" y="40" fill="#0f172a" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="10.2" font-weight="600">Async / OTel</text><rect x="1151" y="29" width="14" height="14" rx="3" fill="#fef2f2" stroke="#dc2626" stroke-width="1.3" stroke-dasharray="3 2"/><text x="1171" y="40" fill="#0f172a" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="10.2" font-weight="600">Guarded / Denied</text>
   </g>
 
   <!-- Diagram body -->
@@ -68,7 +68,7 @@
   </g>
   <rect x="36" y="300" width="154" height="32" rx="6" fill="#ffffff" stroke="#cbd5e1" stroke-width="1"/><text x="113" y="314" text-anchor="middle" fill="#334155" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="8.5" font-weight="700">Polls execution status</text><text x="113" y="326" text-anchor="middle" fill="#64748b" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="7.8">GET /api/executions/:id</text>
   <!-- Zone: Go API · cmd/server (:8080) -->
-  <rect x="228" y="124" width="282" height="222" rx="11" fill="#eff6ff" fill-opacity="0.42" stroke="#3b82f6" stroke-width="1.5" stroke-dasharray="5 3.5"/>
+  <rect x="228" y="124" width="282" height="222" rx="11" fill="#eff6ff" fill-opacity="0.42" stroke="#2563eb" stroke-width="1.5" stroke-dasharray="5 3.5"/>
   <rect x="238" y="113" width="196" height="21" rx="4" fill="#0f172a"/>
   <text x="336.0" y="127.2" text-anchor="middle" fill="#ffffff" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="10.2" font-weight="700" letter-spacing="0.15">Go API · cmd/server (:8080)</text>
   <g filter="url(#cardShadow)">
@@ -85,7 +85,7 @@
     <text x="428.5" y="152.8" text-anchor="middle" fill="#ffffff" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="9.0" font-weight="700">auth · authz</text>
     <text x="436" y="175" text-anchor="middle" fill="#0f172a" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="10.4" font-weight="700">Access Control</text>
     <text x="436" y="191" text-anchor="middle" fill="#475569" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="8.5">bcrypt · CSRF · Can()</text>
-    <text x="436" y="206" text-anchor="middle" fill="#059669" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="8.2" font-weight="700">None / View / Edit</text>
+    <text x="436" y="206" text-anchor="middle" fill="#2563eb" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="8.2" font-weight="700">None / View / Edit</text>
   </g>
   <g filter="url(#cardShadow)">
     <rect x="240" y="232" width="124" height="68" rx="8" fill="#ffffff" stroke="#93c5fd" stroke-width="1.25"/>
@@ -101,72 +101,72 @@
     <text x="420.0" y="234.8" text-anchor="middle" fill="#ffffff" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="9.0" font-weight="700">migration</text>
     <text x="436" y="257" text-anchor="middle" fill="#0f172a" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="10.4" font-weight="700">Review &amp; Submit</text>
     <text x="436" y="273" text-anchor="middle" fill="#475569" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="8.5">approval · EXPLAIN</text>
-    <text x="436" y="288" text-anchor="middle" fill="#d97706" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="8.2" font-weight="700">sqlguard · publisher</text>
+    <text x="436" y="288" text-anchor="middle" fill="#334155" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="8.2" font-weight="700">sqlguard · publisher</text>
   </g>
   <rect x="240" y="310" width="258" height="24" rx="5" fill="#ffffff" stroke="#bfdbfe" stroke-width="1"/><text x="369" y="325.5" text-anchor="middle" fill="#1d4ed8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="8.6" font-weight="700">AES-GCM target creds · pgx pool · hashed sessions</text>
   <!-- Zone: Message Broker -->
-  <rect x="536" y="124" width="186" height="222" rx="11" fill="#fffbeb" fill-opacity="0.42" stroke="#f59e0b" stroke-width="1.5" stroke-dasharray="5 3.5"/>
+  <rect x="536" y="124" width="186" height="222" rx="11" fill="#f8fafc" fill-opacity="0.42" stroke="#475569" stroke-width="1.5" stroke-dasharray="5 3.5"/>
   <rect x="546" y="113" width="113" height="21" rx="4" fill="#0f172a"/>
   <text x="602.5" y="127.2" text-anchor="middle" fill="#ffffff" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="10.2" font-weight="700" letter-spacing="0.15">Message Broker</text>
   <g filter="url(#cardShadow)">
-    <rect x="548" y="150" width="162" height="134" rx="8" fill="#ffffff" stroke="#fcd34d" stroke-width="1.25"/>
+    <rect x="548" y="150" width="162" height="134" rx="8" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.25"/>
     <rect x="558" y="141" width="56" height="17" rx="3.5" fill="#0f172a"/>
     <text x="586.0" y="152.8" text-anchor="middle" fill="#ffffff" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="9.0" font-weight="700">AMQP</text>
-    <rect x="558" y="166" width="30" height="30" rx="8" fill="#fffbeb" stroke="#d97706" stroke-width="1"/><rect x="564.5" y="174.5" width="5" height="13" rx="1.2" fill="none" stroke="#d97706" stroke-width="1.4"/><rect x="570.5" y="174.5" width="5" height="13" rx="1.2" fill="#fffbeb" stroke="#d97706" stroke-width="1.4"/><rect x="576.5" y="174.5" width="5" height="13" rx="1.2" fill="none" stroke="#d97706" stroke-width="1.4"/>
+    <rect x="558" y="166" width="30" height="30" rx="8" fill="#f8fafc" stroke="#334155" stroke-width="1"/><rect x="564.5" y="174.5" width="5" height="13" rx="1.2" fill="none" stroke="#334155" stroke-width="1.4"/><rect x="570.5" y="174.5" width="5" height="13" rx="1.2" fill="#f8fafc" stroke="#334155" stroke-width="1.4"/><rect x="576.5" y="174.5" width="5" height="13" rx="1.2" fill="none" stroke="#334155" stroke-width="1.4"/>
     <text x="596" y="177" fill="#0f172a" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="11.4" font-weight="700">RabbitMQ 4</text>
     <text x="596" y="191" fill="#475569" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="8.5">AMQP :15673</text>
     <text x="559" y="216" fill="#475569" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="9.1">• Mgmt UI :15672</text>
     <text x="559" y="232" fill="#475569" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="9.1">• Publisher confirms</text>
     <text x="559" y="248" fill="#475569" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="9.1">• Manual ack · prefetch</text>
-    <text x="559" y="270" fill="#d97706" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="8.6" font-weight="700">notification only (not SoT)</text>
+    <text x="559" y="270" fill="#334155" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="8.6" font-weight="700">notification only (not SoT)</text>
   </g>
   <g>
-    <rect x="548" y="294" width="162" height="40" rx="6" fill="#fff1f2" stroke="#ef4444" stroke-width="1.25" stroke-dasharray="4 3"/>
-    <text x="629.0" y="309" text-anchor="middle" fill="#b91c1c" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="9.6" font-weight="700">× sqlguard Rejects</text>
+    <rect x="548" y="294" width="162" height="40" rx="6" fill="#fef2f2" stroke="#dc2626" stroke-width="1.25" stroke-dasharray="4 3"/>
+    <text x="629.0" y="309" text-anchor="middle" fill="#dc2626" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="9.6" font-weight="700">× sqlguard Rejects</text>
     <text x="629.0" y="322" text-anchor="middle" fill="#dc2626" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="8.8">BEGIN / COMMIT / ROLLBACK</text>
   </g>
   <!-- Zone: Worker · cmd/worker (:9101) -->
-  <rect x="748" y="124" width="254" height="222" rx="11" fill="#ecfdf5" fill-opacity="0.42" stroke="#10b981" stroke-width="1.5" stroke-dasharray="5 3.5"/>
+  <rect x="748" y="124" width="254" height="222" rx="11" fill="#f8fafc" fill-opacity="0.42" stroke="#2563eb" stroke-width="1.5" stroke-dasharray="5 3.5"/>
   <rect x="758" y="113" width="196" height="21" rx="4" fill="#0f172a"/>
   <text x="856.0" y="127.2" text-anchor="middle" fill="#ffffff" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="10.2" font-weight="700" letter-spacing="0.15">Worker · cmd/worker (:9101)</text>
   <g filter="url(#cardShadow)">
-    <rect x="760" y="150" width="230" height="82" rx="8" fill="#ffffff" stroke="#6ee7b7" stroke-width="1.25"/>
+    <rect x="760" y="150" width="230" height="82" rx="8" fill="#ffffff" stroke="#bfdbfe" stroke-width="1.25"/>
     <rect x="770" y="141" width="101" height="17" rx="3.5" fill="#0f172a"/>
     <text x="820.5" y="152.8" text-anchor="middle" fill="#ffffff" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="9.0" font-weight="700">dblock · Claim</text>
-    <rect x="770" y="167" width="30" height="30" rx="8" fill="#ecfdf5" stroke="#059669" stroke-width="1"/><rect x="778.5" y="181" width="13" height="9" rx="2" fill="none" stroke="#059669" stroke-width="1.5"/><path d="M 781.2 181 V 177.8 C 781.2 175.2 788.8 175.2 788.8 177.8 V 181" fill="none" stroke="#059669" stroke-width="1.5"/><circle cx="785" cy="185.5" r="1.4" fill="#059669"/>
+    <rect x="770" y="167" width="30" height="30" rx="8" fill="#f8fafc" stroke="#2563eb" stroke-width="1"/><rect x="778.5" y="181" width="13" height="9" rx="2" fill="none" stroke="#2563eb" stroke-width="1.5"/><path d="M 781.2 181 V 177.8 C 781.2 175.2 788.8 175.2 788.8 177.8 V 181" fill="none" stroke="#2563eb" stroke-width="1.5"/><circle cx="785" cy="185.5" r="1.4" fill="#2563eb"/>
     <text x="808" y="176" fill="#0f172a" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="11.0" font-weight="700">Lease Lock &amp; Revalidate</text>
     <text x="808" y="191" fill="#475569" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="8.9">database_locks atomic lease</text>
     <text x="772" y="218" fill="#475569" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="8.9">heartbeat renew · 1 active job / DB</text>
   </g>
   <g filter="url(#cardShadow)">
-    <rect x="760" y="246" width="230" height="88" rx="8" fill="#ffffff" stroke="#6ee7b7" stroke-width="1.25"/>
+    <rect x="760" y="246" width="230" height="88" rx="8" fill="#ffffff" stroke="#bfdbfe" stroke-width="1.25"/>
     <rect x="770" y="237" width="136" height="17" rx="3.5" fill="#0f172a"/>
     <text x="838.0" y="248.8" text-anchor="middle" fill="#ffffff" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="9.0" font-weight="700">worker.Run · Sweeper</text>
     <text x="772" y="268" fill="#0f172a" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="10.8" font-weight="700">Execute SQL + Recovery</text>
     <text x="772" y="284" fill="#475569" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="9.0">• Normal &amp; batched SQL + ledger</text>
     <text x="772" y="299" fill="#475569" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="9.0">• Sweeper: republish &amp; recover</text>
-    <text x="772" y="320" fill="#059669" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="8.7" font-weight="700">idempotent via claim + ledger (2nd :9102)</text>
+    <text x="772" y="320" fill="#2563eb" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="8.7" font-weight="700">idempotent via claim + ledger (2nd :9102)</text>
   </g>
   <!-- Zone: Target PostgreSQL -->
-  <rect x="1028" y="124" width="228" height="222" rx="11" fill="#eef2ff" fill-opacity="0.42" stroke="#6366f1" stroke-width="1.5" stroke-dasharray="5 3.5"/>
+  <rect x="1028" y="124" width="228" height="222" rx="11" fill="#eff6ff" fill-opacity="0.42" stroke="#2563eb" stroke-width="1.5" stroke-dasharray="5 3.5"/>
   <rect x="1038" y="113" width="132" height="21" rx="4" fill="#0f172a"/>
   <text x="1104.0" y="127.2" text-anchor="middle" fill="#ffffff" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="10.2" font-weight="700" letter-spacing="0.15">Target PostgreSQL</text>
   <g filter="url(#cardShadow)">
-    <rect x="1040" y="150" width="204" height="144" rx="8" fill="#ffffff" stroke="#a5b4fc" stroke-width="1.25"/>
+    <rect x="1040" y="150" width="204" height="144" rx="8" fill="#ffffff" stroke="#bfdbfe" stroke-width="1.25"/>
     <rect x="1050" y="141" width="124" height="17" rx="3.5" fill="#0f172a"/>
     <text x="1112.0" y="152.8" text-anchor="middle" fill="#ffffff" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="9.0" font-weight="700">target-pg · :15433</text>
-    <rect x="1050" y="166" width="30" height="30" rx="8" fill="#eef2ff" stroke="#4f46e5" stroke-width="1"/><ellipse cx="1065" cy="175.5" rx="7.5" ry="3" fill="none" stroke="#4f46e5" stroke-width="1.45"/><path d="M 1057.5 175.5 V 186.5 C 1057.5 188.2 1060.9 189.5 1065 189.5 C 1069.1 189.5 1072.5 188.2 1072.5 186.5 V 175.5" fill="none" stroke="#4f46e5" stroke-width="1.45"/><path d="M 1057.5 181 C 1057.5 182.7 1060.9 184 1065 184 C 1069.1 184 1072.5 182.7 1072.5 181" fill="none" stroke="#4f46e5" stroke-width="1.35"/>
+    <rect x="1050" y="166" width="30" height="30" rx="8" fill="#eff6ff" stroke="#2563eb" stroke-width="1"/><ellipse cx="1065" cy="175.5" rx="7.5" ry="3" fill="none" stroke="#2563eb" stroke-width="1.45"/><path d="M 1057.5 175.5 V 186.5 C 1057.5 188.2 1060.9 189.5 1065 189.5 C 1069.1 189.5 1072.5 188.2 1072.5 186.5 V 175.5" fill="none" stroke="#2563eb" stroke-width="1.45"/><path d="M 1057.5 181 C 1057.5 182.7 1060.9 184 1065 184 C 1069.1 184 1072.5 182.7 1072.5 181" fill="none" stroke="#2563eb" stroke-width="1.35"/>
     <text x="1088" y="177" fill="#0f172a" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="11.2" font-weight="700">Postgres 17</text>
     <text x="1088" y="191" fill="#475569" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="8.7">Managed DBs</text>
     <text x="1051" y="216" fill="#475569" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="9.1">• DBs: toko, kampus</text>
     <text x="1051" y="232" fill="#475569" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="9.1">• Role: platform_app</text>
     <text x="1051" y="247" fill="#64748b" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="8.4">  (NOSUPERUSER warning)</text>
     <text x="1051" y="264" fill="#475569" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="8.8">• _platform_executions</text>
-    <text x="1051" y="282" fill="#4f46e5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="8.6" font-weight="700">SQL + ledger in 1 tx</text>
+    <text x="1051" y="282" fill="#2563eb" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="8.6" font-weight="700">SQL + ledger in 1 tx</text>
   </g>
-  <rect x="1040" y="304" width="204" height="30" rx="6" fill="#ffffff" stroke="#c7d2fe" stroke-width="1"/><text x="1142" y="317.5" text-anchor="middle" fill="#4338ca" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="8.6" font-weight="700">test-pg :15434 (tmpfs)</text><text x="1142" y="328.5" text-anchor="middle" fill="#64748b" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="7.8">isolated integration tests</text>
+  <rect x="1040" y="304" width="204" height="30" rx="6" fill="#ffffff" stroke="#bfdbfe" stroke-width="1"/><text x="1142" y="317.5" text-anchor="middle" fill="#1d4ed8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="8.6" font-weight="700">test-pg :15434 (tmpfs)</text><text x="1142" y="328.5" text-anchor="middle" fill="#64748b" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="7.8">isolated integration tests</text>
   <!-- Zone: Platform PostgreSQL · SoT -->
-  <rect x="24" y="390" width="348" height="244" rx="11" fill="#eff6ff" fill-opacity="0.42" stroke="#3b82f6" stroke-width="1.5" stroke-dasharray="5 3.5"/>
+  <rect x="24" y="390" width="348" height="244" rx="11" fill="#eff6ff" fill-opacity="0.42" stroke="#2563eb" stroke-width="1.5" stroke-dasharray="5 3.5"/>
   <rect x="34" y="379" width="184" height="21" rx="4" fill="#0f172a"/>
   <text x="126.0" y="393.2" text-anchor="middle" fill="#ffffff" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="10.2" font-weight="700" letter-spacing="0.15">Platform PostgreSQL · SoT</text>
   <g filter="url(#cardShadow)">
@@ -199,11 +199,11 @@
   </g>
   <rect x="36" y="600" width="324" height="24" rx="5" fill="#ffffff" stroke="#bfdbfe" stroke-width="1"/><text x="198" y="615.5" text-anchor="middle" fill="#1d4ed8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="8.7" font-weight="700">CREDENTIALS_KEY (32B) required at startup · worker pool: 2</text>
   <!-- Zone: Migration Review &amp; Execution Lifecycle -->
-  <rect x="398" y="390" width="452" height="244" rx="11" fill="#fffbeb" fill-opacity="0.42" stroke="#f59e0b" stroke-width="1.5" stroke-dasharray="5 3.5"/>
+  <rect x="398" y="390" width="452" height="244" rx="11" fill="#f8fafc" fill-opacity="0.42" stroke="#475569" stroke-width="1.5" stroke-dasharray="5 3.5"/>
   <rect x="408" y="379" width="267" height="21" rx="4" fill="#0f172a"/>
   <text x="541.5" y="393.2" text-anchor="middle" fill="#ffffff" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="10.2" font-weight="700" letter-spacing="0.15">Migration Review &amp; Execution Lifecycle</text>
   <g filter="url(#cardShadow)">
-    <rect x="410" y="414" width="428" height="76" rx="8" fill="#ffffff" stroke="#fcd34d" stroke-width="1.25"/>
+    <rect x="410" y="414" width="428" height="76" rx="8" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.25"/>
     <rect x="420" y="405" width="141" height="17" rx="3.5" fill="#0f172a"/>
     <text x="490.5" y="416.8" text-anchor="middle" fill="#ffffff" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="9.0" font-weight="700">End-to-End State Flow</text>
     <rect x="422" y="427" width="88" height="50" rx="6" fill="#eff6ff" stroke="#93c5fd" stroke-width="1"/>
@@ -211,18 +211,18 @@
     <text x="466" y="456" text-anchor="middle" fill="#0f172a" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="9.0" font-weight="700">EDIT grant</text>
     <text x="466" y="468" text-anchor="middle" fill="#475569" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="7.3">pending_review</text>
     <path d="M 510 452 L 527 452" fill="none" stroke="#334155" stroke-width="1.4" marker-end="url(#arrSlate)"/>
-    <rect x="527" y="427" width="88" height="50" rx="6" fill="#f5f3ff" stroke="#c4b5fd" stroke-width="1"/>
-    <text x="571" y="442" text-anchor="middle" fill="#6d28d9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="8.5" font-weight="700">2. Review</text>
+    <rect x="527" y="427" width="88" height="50" rx="6" fill="#eff6ff" stroke="#bfdbfe" stroke-width="1"/>
+    <text x="571" y="442" text-anchor="middle" fill="#1d4ed8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="8.5" font-weight="700">2. Review</text>
     <text x="571" y="456" text-anchor="middle" fill="#0f172a" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="9.0" font-weight="700">All Leaders</text>
     <text x="571" y="468" text-anchor="middle" fill="#475569" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="7.6">approve / reject</text>
     <path d="M 615 452 L 632 452" fill="none" stroke="#334155" stroke-width="1.4" marker-end="url(#arrSlate)"/>
-    <rect x="632" y="427" width="88" height="50" rx="6" fill="#fffbeb" stroke="#fcd34d" stroke-width="1"/>
-    <text x="676" y="442" text-anchor="middle" fill="#b45309" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="8.5" font-weight="700">3. Enqueue</text>
+    <rect x="632" y="427" width="88" height="50" rx="6" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1"/>
+    <text x="676" y="442" text-anchor="middle" fill="#334155" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="8.5" font-weight="700">3. Enqueue</text>
     <text x="676" y="456" text-anchor="middle" fill="#0f172a" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="9.0" font-weight="700">RabbitMQ</text>
     <text x="676" y="468" text-anchor="middle" fill="#475569" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="7.6">queued → claim</text>
     <path d="M 720 452 L 737 452" fill="none" stroke="#334155" stroke-width="1.4" marker-end="url(#arrSlate)"/>
-    <rect x="737" y="427" width="88" height="50" rx="6" fill="#ecfdf5" stroke="#6ee7b7" stroke-width="1"/>
-    <text x="781" y="442" text-anchor="middle" fill="#047857" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="8.5" font-weight="700">4. Result</text>
+    <rect x="737" y="427" width="88" height="50" rx="6" fill="#f8fafc" stroke="#bfdbfe" stroke-width="1"/>
+    <text x="781" y="442" text-anchor="middle" fill="#1d4ed8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="8.5" font-weight="700">4. Result</text>
     <text x="781" y="456" text-anchor="middle" fill="#0f172a" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="9.0" font-weight="700">Tx + Ledger</text>
     <text x="781" y="468" text-anchor="middle" fill="#475569" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="7.4">ok / fail / partial</text>
   </g>
@@ -239,21 +239,21 @@
     <circle cx="430" cy="590" r="8.5" fill="#0f172a"/><text x="430" y="593.3" text-anchor="middle" fill="#ffffff" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="9.2" font-weight="700">3</text>
     <text x="446" y="588" fill="#0f172a" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="9.8" font-weight="700">SQL Injection &amp; Timeout Isolation</text>
     <text x="446" y="600" fill="#475569" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="8.7">pgx.Identifier + parameterized values + READ ONLY 5s cap</text>
-    <text x="624" y="616" text-anchor="middle" fill="#d97706" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="8.5" font-weight="700">graceful SIGINT/SIGTERM drains jobs &amp; flushes OTel (5s)</text>
+    <text x="624" y="616" text-anchor="middle" fill="#334155" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="8.5" font-weight="700">graceful SIGINT/SIGTERM drains jobs &amp; flushes OTel (5s)</text>
   </g>
   <!-- Zone: Observability &amp; Quality Gates -->
-  <rect x="876" y="390" width="380" height="244" rx="11" fill="#f5f3ff" fill-opacity="0.42" stroke="#8b5cf6" stroke-width="1.5" stroke-dasharray="5 3.5"/>
+  <rect x="876" y="390" width="380" height="244" rx="11" fill="#eff6ff" fill-opacity="0.42" stroke="#2563eb" stroke-width="1.5" stroke-dasharray="5 3.5"/>
   <rect x="886" y="379" width="209" height="21" rx="4" fill="#0f172a"/>
   <text x="990.5" y="393.2" text-anchor="middle" fill="#ffffff" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="10.2" font-weight="700" letter-spacing="0.15">Observability &amp; Quality Gates</text>
   <g filter="url(#cardShadow)">
-    <rect x="888" y="414" width="174" height="102" rx="8" fill="#ffffff" stroke="#c4b5fd" stroke-width="1.25"/>
+    <rect x="888" y="414" width="174" height="102" rx="8" fill="#ffffff" stroke="#bfdbfe" stroke-width="1.25"/>
     <rect x="898" y="405" width="130" height="17" rx="3.5" fill="#0f172a"/>
     <text x="963.0" y="416.8" text-anchor="middle" fill="#ffffff" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="9.0" font-weight="700">OTel LGTM (profile)</text>
-    <rect x="897" y="429" width="30" height="30" rx="8" fill="#f5f3ff" stroke="#7c3aed" stroke-width="1"/><rect x="904.5" y="445" width="3.5" height="6.5" rx="0.8" fill="#7c3aed"/><rect x="910.2" y="440" width="3.5" height="11.5" rx="0.8" fill="#7c3aed"/><rect x="916" y="436.5" width="3.5" height="15" rx="0.8" fill="#7c3aed"/>
+    <rect x="897" y="429" width="30" height="30" rx="8" fill="#eff6ff" stroke="#2563eb" stroke-width="1"/><rect x="904.5" y="445" width="3.5" height="6.5" rx="0.8" fill="#2563eb"/><rect x="910.2" y="440" width="3.5" height="11.5" rx="0.8" fill="#2563eb"/><rect x="916" y="436.5" width="3.5" height="15" rx="0.8" fill="#2563eb"/>
     <text x="935" y="440" fill="#0f172a" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="10.4" font-weight="700">Grafana Stack</text>
     <text x="935" y="454" fill="#475569" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="8.0">:3000 · Prom :9090</text>
     <text x="899" y="479" fill="#475569" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="8.7">OTLP :4317 gRPC / :4318 HTTP</text>
-    <text x="899" y="495" fill="#7c3aed" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="8.5" font-weight="700">traces + structured logs</text>
+    <text x="899" y="495" fill="#2563eb" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="8.5" font-weight="700">traces + structured logs</text>
   </g>
   <g filter="url(#cardShadow)">
     <rect x="1072" y="414" width="172" height="102" rx="8" fill="#ffffff" stroke="#93c5fd" stroke-width="1.25"/>
@@ -266,7 +266,7 @@
     <text x="1084" y="504" fill="#2563eb" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="8.5" font-weight="700">slog JSON (no log forging)</text>
   </g>
   <g filter="url(#cardShadow)">
-    <rect x="888" y="528" width="356" height="96" rx="8" fill="#ffffff" stroke="#6ee7b7" stroke-width="1.25"/>
+    <rect x="888" y="528" width="356" height="96" rx="8" fill="#ffffff" stroke="#bfdbfe" stroke-width="1.25"/>
     <rect x="898" y="519" width="170" height="17" rx="3.5" fill="#0f172a"/>
     <text x="983.0" y="530.8" text-anchor="middle" fill="#ffffff" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="9.0" font-weight="700">k6 Load Test &amp; CodeQL SAST</text>
     <circle cx="908" cy="553" r="8.5" fill="#0f172a"/><text x="908" y="556.3" text-anchor="middle" fill="#ffffff" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="9.2" font-weight="700">1</text>
@@ -275,18 +275,18 @@
     <circle cx="908" cy="588" r="8.5" fill="#0f172a"/><text x="908" y="591.3" text-anchor="middle" fill="#ffffff" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="9.2" font-weight="700">2</text>
     <text x="924" y="586" fill="#0f172a" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="9.8" font-weight="700">CodeQL Security-Extended (Go + JS/TS via GH Actions)</text>
     <text x="924" y="598" fill="#475569" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="8.6">0 JS/TS alerts · Go slog JSON log-forging test verified</text>
-    <text x="1066" y="615" text-anchor="middle" fill="#059669" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="8.5" font-weight="700">go test -race -tags=integration -p 1 ./...</text>
+    <text x="1066" y="615" text-anchor="middle" fill="#2563eb" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="8.5" font-weight="700">go test -race -tags=integration -p 1 ./...</text>
   </g>
   <path d="M 202 222 L 226 222" fill="none" stroke="#334155" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arrSlate)"/>
-  <path d="M 510 222 L 534 222" fill="none" stroke="#d97706" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 3.5" marker-end="url(#arrAmber)"/>
-  <path d="M 722 222 L 746 222" fill="none" stroke="#d97706" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 3.5" marker-end="url(#arrAmber)"/>
-  <path d="M 1002 222 L 1026 222" fill="none" stroke="#059669" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arrEmerald)"/>
+  <path d="M 510 222 L 534 222" fill="none" stroke="#334155" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 3.5" marker-end="url(#arrAmber)"/>
+  <path d="M 722 222 L 746 222" fill="none" stroke="#334155" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 3.5" marker-end="url(#arrAmber)"/>
+  <path d="M 1002 222 L 1026 222" fill="none" stroke="#2563eb" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arrEmerald)"/>
   <path d="M 262 346 L 262 388" fill="none" stroke="#2563eb" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arrBlue)"/>
   <rect x="193.2" y="361.5" width="61.5" height="13" rx="3" fill="#ffffff" opacity="0.94"/><text x="224" y="371" text-anchor="middle" fill="#1d4ed8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="9.0" font-weight="700">GORM / SQL</text>
-  <path d="M 822 346 L 822 366 L 330 366 L 330 388" fill="none" stroke="#059669" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 3.5" marker-end="url(#arrEmerald)"/>
-  <rect x="475.7" y="354.5" width="200.6" height="13" rx="3" fill="#ffffff" opacity="0.94"/><text x="576" y="364" text-anchor="middle" fill="#047857" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="9.0" font-weight="700">dblock lease · claim · status updates</text>
-  <path d="M 962 346 L 962 366 L 1146 366 L 1146 388" fill="none" stroke="#7c3aed" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 3.5" marker-end="url(#arrViolet)"/>
-  <rect x="997.5" y="354.5" width="113.0" height="13" rx="3" fill="#ffffff" opacity="0.94"/><text x="1054" y="364" text-anchor="middle" fill="#6d28d9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="9.0" font-weight="700">OTLP · :9101 metrics</text>
+  <path d="M 822 346 L 822 366 L 330 366 L 330 388" fill="none" stroke="#2563eb" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 3.5" marker-end="url(#arrEmerald)"/>
+  <rect x="475.7" y="354.5" width="200.6" height="13" rx="3" fill="#ffffff" opacity="0.94"/><text x="576" y="364" text-anchor="middle" fill="#1d4ed8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="9.0" font-weight="700">dblock lease · claim · status updates</text>
+  <path d="M 962 346 L 962 366 L 1146 366 L 1146 388" fill="none" stroke="#2563eb" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 3.5" marker-end="url(#arrViolet)"/>
+  <rect x="997.5" y="354.5" width="113.0" height="13" rx="3" fill="#ffffff" opacity="0.94"/><text x="1054" y="364" text-anchor="middle" fill="#1d4ed8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="9.0" font-weight="700">OTLP · :9101 metrics</text>
 
   <!-- Footer -->
   <text x="640.0" y="664" text-anchor="middle" fill="#64748b" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="10.8" font-style="italic">Platform-DB-first reliability: credentials AES-GCM encrypted · sessions hashed · mutations require leader review, sqlguard &amp; DB lease</text>
